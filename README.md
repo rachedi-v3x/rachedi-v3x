@@ -3,8 +3,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rachedi-v3x" alt="rachedi-v3x" /></a> </p>
 
-- 🔭 I’m currently working on **Ciphertoria**
-
 - 🌱 I’m currently learning **Linux, Networking, Web pentesting, Cryptography, Cpp, Reverse Engineering**
 
 - 👯 I’m looking to collaborate on **Cryptography & Cybersecurity Projects**
